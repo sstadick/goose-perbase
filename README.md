@@ -8,6 +8,8 @@ and raw column iterator, rather than an HTSlib pileup wrapper. The application
 and aggregation are Goose; BGZF decompression and base unpacking use the native
 kernels supplied by its dependencies. No Rust or HTSlib runtime is needed.
 
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-perbase/) · [API reference](https://sstadick.github.io/gooseverse/goose-perbase/api/)**
+
 **[Benchmarks and reproduction](bench/README.md)** · **[Aggregation API](API.md)**
 
 ## Build and run

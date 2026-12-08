@@ -15,7 +15,7 @@ import seqair.bam_index;
 import seqair.pileup;
 import seqair.cram;
 import seqair.cram_index;
-import bio from "github.com/sstadick/goose-bio@v0.4.1";
+import bio from "github.com/sstadick/goose-bio@v0.4.2";
 import bio.faidx;
 import bgzf from "github.com/sstadick/goose-bgzf@v0.1.2";
 import deflate from "github.com/sstadick/goose-deflate@v0.1.0";

@@ -9,7 +9,7 @@ import seqair.pileup;
 import seqair.cram;
 import seqair.cram_index;
 import seqair.sam;
-import bio from "github.com/sstadick/goose-bio@v0.4.1";
+import bio from "github.com/sstadick/goose-bio@v0.4.2";
 import bio.faidx;
 import io from "github.com/sstadick/goose-io@v0.3.0";
 

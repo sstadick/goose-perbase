@@ -15,9 +15,9 @@ kernels supplied by its dependencies. No Rust or HTSlib runtime is needed.
 ## Build and run
 
 Requires Goose, Python 3.11+, Clang, and CMake 3.20+. Tested with Goose
-[`1838de45`](https://github.com/aardappel/goose/commit/1838de45b8823cac6c3e02a431f0134012212d39)
+[`052dc6ff`](https://github.com/aardappel/goose/commit/052dc6ff8d749decc0346ee1bb73dc2772385115)
 and Clang 18.1.3 on Linux x86-64. Runtime imports pin goose-seqair v0.4.0
-(CRAI-indexed CRAM), goose-bio v0.4.1 (plain/BGZF indexed FASTA), goose-bgzf
+(CRAI-indexed CRAM), goose-bio v0.4.2 (plain/BGZF indexed FASTA), goose-bgzf
 v0.1.2, goose-io v0.3.0 and goose-bitvec v0.1.0. Goose downloads these dependencies automatically;
 no sibling library checkout is needed. CI checks Linux x86-64 and ARM64 against
 Rust Perbase v1.4.1, including bounds checks and ASan/UBSan.
